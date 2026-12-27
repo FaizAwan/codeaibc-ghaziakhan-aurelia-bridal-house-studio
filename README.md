@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-aurelia-bridal-house-studio
-aurelia-bridal-house-studio by Ghazia Khan
+# aurelia-bridal-house-studio
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/aurelia-bridal-house-studio/
